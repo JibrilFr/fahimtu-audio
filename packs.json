@@ -3,6 +3,9 @@
   "packs": [
     {"id": "alphabet", "titre": "Alphabet", "description": "Les 28 lettres, avec a, i, ou", "version": 1,
      "url": "https://github.com/JibrilFr/fahimtu-audio/releases/download/alphabet-v1/pack-alphabet-v1.zip",
-     "taille": 494145, "sha256": "dfbd0ad7ab738565bfd3c3d40a13ba325e97b4f21ce84e8eb0accbad136d1826"}
+     "taille": 494145, "sha256": "dfbd0ad7ab738565bfd3c3d40a13ba325e97b4f21ce84e8eb0accbad136d1826"},
+    {"id": "mots", "titre": "Mots", "description": "Un extrait récité par mot (Alafasy)", "version": 1,
+     "url": "https://github.com/JibrilFr/fahimtu-audio/releases/download/mots-v1/pack-mots-v1.zip",
+     "taille": 25756852, "sha256": "19080904d1198e21fa076b4a96add52b3f047a6c41a2981649091d7a9e0b5ac4"}
   ]
 }
