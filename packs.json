@@ -1,1 +1,8 @@
-{"version": 1, "packs": []}
+{
+  "version": 1,
+  "packs": [
+    {"id": "alphabet", "titre": "Alphabet", "description": "Les 28 lettres, avec a, i, ou", "version": 1,
+     "url": "https://github.com/JibrilFr/fahimtu-audio/releases/download/alphabet-v1/pack-alphabet-v1.zip",
+     "taille": 494145, "sha256": "dfbd0ad7ab738565bfd3c3d40a13ba325e97b4f21ce84e8eb0accbad136d1826"}
+  ]
+}
