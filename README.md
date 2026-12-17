@@ -7,6 +7,7 @@ Ce dépôt ne contient que des sons tiers, préparés par les scripts de `pipeli
 | Pack | Contenu | Source |
 |---|---|---|
 | Alphabet | Les 28 lettres avec les voyelles a, i, ou (84 sons) | Dataset [Pelafalan Huruf Hijaiyah](https://huggingface.co/datasets/Reinjin/Pelafalan_Huruf_Hijaiyah) (AFL-3.0) |
+| Noms des lettres | Le nom de chacune des 28 lettres : alif, bâ', tâ'… (28 sons) | Enregistrement d'Ibraheem alex sur Wikipédia en arabe, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D8%AD%D8%B1%D9%88%D9%81_%D8%A7%D9%84%D8%A3%D8%A8%D8%AC%D8%AF%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9_Arabic_alphabet.ogg) (GFDL 1.2 ou ultérieure ; distribué sous la GFDL 1.3), découpé en un fichier par lettre et normalisé. Crédits et texte de la licence dans le zip (`noms/CREDITS.txt`, `noms/LICENCE-GFDL-1.3.txt`) |
 | Mots | Un court extrait récité par mot du Coran | Récitation de Mishary Rashid Alafasy (via [EveryAyah](https://everyayah.com)), découpée avec le minutage de [quran.com](https://quran.com) |
 
 `packs.json` liste la dernière version de chaque pack (adresse, taille, empreinte SHA-256) : l'appli s'en sert pour proposer les mises à jour.
