@@ -1,6 +1,6 @@
 # Fahimtu : sons
 
-Les packs de sons de l'appli [Fahimtu](https://github.com/JibrilFr/fahimtu) (vocabulaire du Coran), publiés dans les **Releases** de ce dépôt. L'appli les télécharge à la demande (Réglages → Téléchargements).
+Les packs de sons de l'appli [Fahimtu](https://github.com/JibrilFr/fahimtu) (vocabulaire du Coran), publiés dans les **Releases** de ce dépôt. L'appli les télécharge à la demande (Réglages → Sons hors ligne).
 
 Ce dépôt ne contient que des sons tiers, préparés par les scripts de `pipeline/audio/` du dépôt principal. Il est séparé du code pour que l'appli ne soit jamais bloquée si un ayant droit demande le retrait d'un son.
 
